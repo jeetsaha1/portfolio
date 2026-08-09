@@ -2,131 +2,470 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Jeet Saha | Frontend Developer</title>
-
+<title>Jeet Saha — Computer Science Engineer, AI &amp; ML</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Jeet Saha - Frontend & Full Stack Developer Portfolio">
-<link rel="icon" type="image/svg+xml"
-href="data:image/svg+xml,
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
-<rect width='100' height='100' rx='18' fill='%23ff2d55'/>
-<text x='50%' y='65%' text-anchor='middle'
-font-size='55' fill='white'
-font-family='Arial, sans-serif'
-font-weight='700'>JS</text>
-</svg>">
+<meta name="description" content="Jeet Saha — Computer Science &amp; Engineering student specialising in AI, Machine Learning and Full Stack Development. Portfolio, projects, certifications and experience.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230B0E14'/><text x='50%25' y='68%25' text-anchor='middle' font-size='52' fill='%23C9A227' font-family='Georgia, serif' font-weight='700'>JS</text></svg>">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header class="navbar">
-    <div class="logo">My Portfolio</div>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+<div class="page-bg" aria-hidden="true">
+    <div class="page-bg-orb orb-a"></div>
+    <div class="page-bg-orb orb-b"></div>
+    <div class="page-bg-grid"></div>
+</div>
+
+<!-- ============ NOISE / GRAIN OVERLAY ============ -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ PROGRESS RAIL ============ -->
+<div class="scroll-rail" aria-hidden="true"><div class="scroll-rail-fill" id="scrollFill"></div></div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+    <a href="#home" class="brand">
+        <span class="brand-mark">JS</span>
+        <span class="brand-text">Jeet&nbsp;Saha</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active" data-index="00">Home</a>
+        <a href="#about" class="nav-link" data-index="01">About</a>
+        <a href="#skills" class="nav-link" data-index="02">Skills</a>
+        <a href="#certifications" class="nav-link" data-index="03">Certifications</a>
+        <a href="#projects" class="nav-link" data-index="04">Projects</a>
+        <a href="#experience" class="nav-link" data-index="05">Experience</a>
+        <a href="#contact" class="nav-link" data-index="06">Contact</a>
     </nav>
+
+    <div class="navbar-actions">
+        <a href="Jeet_Saha_Resume.pdf" download class="btn btn-ghost btn-sm">Résumé</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
 </header>
 
-<!-- HERO -->
-<section id="home" class="hero reveal">
-    <div class="hero-text">
-        <p class="welcome">Hello there, welcome to my site</p>
-        <h1>I'm <span>Jeet Saha</span></h1>
-        <h2>Frontend Developer</h2>
-        <h3>Also a Full Stack Developer</h3>
+<!-- ============ HERO ============ -->
+<section id="home" class="hero">
+    <div class="hero-canvas-wrap" aria-hidden="true">
+        <canvas id="heroCanvas"></canvas>
+    </div>
 
-        <div class="buttons">
-            <a href="#projects" class="btn primary">Portfolio</a>
-            <a href="#contact" class="btn outline">Contact </a>
-             <a href="cvpdf" class="btn outline" target="_blank" download>
-            Download CV
-        </a>
+    <div class="hero-inner">
+        <p class="eyebrow reveal-up"><span class="eyebrow-dot"></span>Kolkata, India — Open to opportunities</p>
+
+        <h1 class="hero-title">
+            <span class="reveal-up" style="--d:0">Jeet</span>
+            <span class="reveal-up" style="--d:1">Saha</span>
+        </h1>
+
+        <p class="hero-role reveal-up" style="--d:2">
+            Computer Science &amp; Engineering student building at the intersection of
+            <span class="hl">Artificial Intelligence</span>,
+            <span class="hl">Machine Learning</span> and
+            <span class="hl">Full-Stack Web Development</span>.
+        </p>
+
+        <div class="hero-stats reveal-up" style="--d:3">
+            <div class="stat">
+                <span class="stat-num" data-count="9.55" data-decimals="2">0</span>
+                <span class="stat-label">CGPA · IEM Kolkata</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <span class="stat-num" data-count="7" data-decimals="0">0</span>
+                <span class="stat-label">Certifications earned</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <span class="stat-num" data-count="3" data-decimals="0">0</span>
+                <span class="stat-label">Internships completed</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+                <span class="stat-num" data-count="7" data-decimals="0">0</span>
+                <span class="stat-label">Dept. rank, CSE · UEM</span>
+            </div>
         </div>
-       
 
+        <div class="hero-actions reveal-up" style="--d:4">
+            <a href="#projects" class="btn btn-primary">View my work</a>
+            <a href="#contact" class="btn btn-outline">Get in touch</a>
+        </div>
     </div>
 
-    <div class="hero-image">
-        <img src="scroll.gif" alt="Jeet Saha">
-    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll to About">
+        <span class="scroll-cue-line"></span>
+        <span>Scroll</span>
+    </a>
 </section>
 
-<!-- ABOUT -->
-<section id="about" class="about reveal">
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section about">
     <div class="container two-col">
-        <div>
-            <h2>About Me</h2>
-            <p>
-                I am a Computer Science student passionate about AI and data science, with a strong drive to transform complex ideas into intelligent, real-world solutions. I thrive at the intersection of logic, creativity, and technology—building systems that are not just functional, but impactful. Constantly learning and experimenting, I aim to grow into an engineer who creates meaningful technology with precision and purpose.
+        <div class="about-copy">
+            <p class="section-eyebrow reveal">01 — About</p>
+            <h2 class="section-title reveal">Precision, curiosity, and a bias for building.</h2>
+            <p class="reveal">
+                I'm a Computer Science &amp; Engineering undergraduate at the Institute of Engineering and Management,
+                Kolkata, with a deep interest in Artificial Intelligence and Machine Learning. I like taking complex,
+                ambiguous ideas and turning them into intelligent, working systems — whether that's a chatbot-driven
+                payroll platform, a personal AI assistant, or an academic mentor tool.
             </p>
+            <p class="reveal">
+                I'm constantly learning at the boundary of logic, creativity and technology, and I care about
+                building software with precision as much as purpose. Outside the classroom, I've trained across
+                full-stack development, cybersecurity and applied data analytics through structured internships and
+                an international study programme.
+            </p>
+
+            <div class="about-facts reveal">
+                <div class="fact">
+                    <span class="fact-label">Based in</span>
+                    <span class="fact-value">Madhyamgram, Kolkata, West Bengal</span>
+                </div>
+                <div class="fact">
+                    <span class="fact-label">Studying</span>
+                    <span class="fact-value">B.Tech, Computer Science &amp; Engineering</span>
+                </div>
+                <div class="fact">
+                    <span class="fact-label">Focus areas</span>
+                    <span class="fact-value">AI / ML, Full-Stack Development, Data Analytics</span>
+                </div>
+                <div class="fact">
+                    <span class="fact-label">Languages spoken</span>
+                    <span class="fact-value">English, Hindi, Bengali</span>
+                </div>
+            </div>
         </div>
 
-        <div class="about-image">
-            <span class="glow"></span>
-            <img src="picture.png" alt="Jeet Saha">
+        <div class="about-visual reveal">
+            <div class="portrait-frame">
+                <span class="portrait-corner tl"></span>
+                <span class="portrait-corner br"></span>
+                <img src="profile.jpeg" alt="Portrait of Jeet Saha" onerror="this.parentElement.classList.add('img-fallback')">
+                <div class="portrait-fallback-text">JS</div>
+            </div>
+            <div class="portrait-caption">
+                <span class="portrait-caption-dot"></span>
+                Institute of Engineering and Management, Kolkata
+            </div>
+        </div>
+    </div>
+
+    <!-- EDUCATION TIMELINE -->
+    <div class="container">
+        <h3 class="subsection-title reveal">Education</h3>
+        <div class="timeline">
+            <div class="timeline-item reveal">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-head">
+                        <h4>B.Tech, Computer Science &amp; Engineering</h4>
+                        <span class="timeline-date">Aug 2024 — Present</span>
+                    </div>
+                    <p>Institute of Engineering and Management, Kolkata</p>
+                    <span class="timeline-tag">CGPA 9.55 (current)</span>
+                </div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-head">
+                        <h4>Class 12 — Science</h4>
+                        <span class="timeline-date">Jan 2022 — Jan 2024</span>
+                    </div>
+                    <p>New Barrackpore Colony Boys' High School · Physics, Chemistry, Mathematics, Computer Science</p>
+                    <span class="timeline-tag">91%</span>
+                </div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-head">
+                        <h4>Class 10</h4>
+                        <span class="timeline-date">Jan 2016 — Jan 2022</span>
+                    </div>
+                    <p>New Barrackpore Colony Boys' High School</p>
+                    <span class="timeline-tag">89.14%</span>
+                </div>
+            </div>
         </div>
     </div>
 </section>
 
-<!-- PROJECTS -->
-<section id="projects" class="projects reveal">
-    <h2 class="center">Projects</h2>
-    <div class="project-grid" id="projectGrid"></div>
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="section skills">
+    <div class="container">
+        <p class="section-eyebrow reveal">02 — Skills</p>
+        <h2 class="section-title reveal">A toolkit built for building intelligent products.</h2>
+
+        <div class="skills-layout">
+            <!-- Proficiency bars -->
+            <div class="skills-primary reveal">
+                <h3 class="subsection-title small">Core proficiency</h3>
+                <div class="skill-row" data-pct="90">
+                    <div class="skill-row-head"><span>HTML / CSS</span><span class="skill-pct">90%</span></div>
+                    <div class="bar"><div class="fill"></div></div>
+                </div>
+                <div class="skill-row" data-pct="40">
+                    <div class="skill-row-head"><span>JavaScript</span><span class="skill-pct">60%</span></div>
+                    <div class="bar"><div class="fill"></div></div>
+                </div>
+                <div class="skill-row" data-pct="80">
+                    <div class="skill-row-head"><span>Python</span><span class="skill-pct">80%</span></div>
+                    <div class="bar"><div class="fill"></div></div>
+                </div>
+                <div class="skill-row" data-pct="90">
+                    <div class="skill-row-head"><span>C</span><span class="skill-pct">90%</span></div>
+                    <div class="bar"><div class="fill"></div></div>
+                </div>
+                <div class="skill-row" data-pct="50">
+                    <div class="skill-row-head"><span>C++</span><span class="skill-pct">79%</span></div>
+                    <div class="bar"><div class="fill"></div></div>
+                </div>
+                <div class="skill-row" data-pct="80">
+                    <div class="skill-row-head"><span>Java</span><span class="skill-pct">80%</span></div>
+                    <div class="bar"><div class="fill"></div></div>
+                </div>
+            </div>
+
+            <!-- Categorized chips -->
+            <div class="skills-secondary reveal">
+                <div class="skill-group">
+                    <h4><span class="skill-group-index">Web</span>Web Technologies</h4>
+                    <div class="chip-row">
+                        <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h4><span class="skill-group-index">Tools</span>Tools &amp; Environments</h4>
+                    <div class="chip-row">
+                        <span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">VS Code</span>
+                        <span class="chip">IntelliJ IDEA</span><span class="chip">XAMPP</span><span class="chip">Jupyter Notebook</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h4><span class="skill-group-index">Core</span>Core Concepts</h4>
+                    <div class="chip-row">
+                        <span class="chip">Data Structures</span><span class="chip">OOP</span><span class="chip">Machine Learning</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h4><span class="skill-group-index">Soft</span>Soft Skills</h4>
+                    <div class="chip-row">
+                        <span class="chip">Public Relations</span><span class="chip">Teamwork</span>
+                        <span class="chip">Effective Communication</span><span class="chip">Problem Solving</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 </section>
 
-<!-- SKILLS -->
-<section id="skills" class="skills reveal">
-    <h2 class="center">Skills</h2>
+<!-- ============ CERTIFICATIONS ============ -->
+<section id="certifications" class="section certifications">
+    <div class="container">
+        <p class="section-eyebrow reveal">03 — Certifications</p>
+        <div class="section-head-row reveal">
+            <h2 class="section-title no-margin">Credentials earned along the way.</h2>
+        </div>
+        <p class="section-sub reveal">Training programmes, internship certifications and coursework — click any card to preview the details.</p>
 
-    <div class="skill">
-        <span>HTML / CSS</span>
-        <div class="bar"><div class="fill" data-width="90%"></div></div>
+        <div class="cert-grid reveal" id="certGrid">
+            <!-- populated by script.js -->
+        </div>
     </div>
-
-    <div class="skill">
-        <span>JavaScript</span>
-        <div class="bar"><div class="fill" data-width="60%"></div></div>
-    </div>
-
-    <div class="skill">
-        <span>Python</span>
-        <div class="bar"><div class="fill" data-width="80%"></div></div>
-    </div>
-    <div class="skill">
-        <span>C</span>
-        <div class="bar"><div class="fill" data-width="90%"></div></div>
-    </div>
-    <div class="skill">
-        <span>C++</span>
-        <div class="bar"><div class="fill" data-width="79%"></div></div>
-    </div>
-    <div class="skill">
-        <span>Java</span>
-        <div class="bar"><div class="fill" data-width="80%"></div></div>
-    </div>
-    
 </section>
 
-<!-- CONTACT -->
-<section id="contact" class="contact reveal">
-    <h2>Connect With Me</h2>
-    <p>Open to collaboration and new opportunities.</p>
-
-    <div class="contact-info">
-        <a href="mailto:jeet2022saha@gmail.com">📧 jeet2022saha@gmail.com</a>
-        <a href="https://github.com/jeetsaha1" target="_blank">GitHub</a>
-        <a href="https://linkedin.com/in/jeetsaha1" target="_blank">LinkedIn</a>
+<!-- Certificate modal (preview) -->
+<div class="modal-backdrop" id="certModal">
+    <div class="modal cert-modal">
+        <button class="modal-close" id="certModalClose" aria-label="Close">×</button>
+        <div class="cert-modal-image" id="certModalImageWrap">
+            <img id="certModalImage" src="" alt="">
+            <div class="cert-modal-noimage" id="certModalNoImage">
+                <span>No image attached</span>
+            </div>
+        </div>
+        <div class="cert-modal-body">
+            <span class="cert-modal-issuer" id="certModalIssuer"></span>
+            <h3 id="certModalTitle"></h3>
+            <span class="cert-modal-year" id="certModalYear"></span>
+        </div>
     </div>
+</div>
 
-    <footer>© 2025 Jeet Saha</footer>
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="section projects">
+    <div class="container">
+        <p class="section-eyebrow reveal">04 — Projects</p>
+        <h2 class="section-title reveal">Selected work.</h2>
+        <p class="section-sub reveal">A mix of shipped builds and work in progress — filter by status.</p>
+
+        <div class="filter-row reveal" id="projectFilters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+            <button class="filter-btn" data-filter="ongoing">Ongoing</button>
+        </div>
+
+        <div class="project-grid reveal" id="projectGrid"></div>
+    </div>
 </section>
 
-<script src="control.js"></script>
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="section experience">
+    <div class="container">
+        <p class="section-eyebrow reveal">05 — Experience</p>
+        <h2 class="section-title reveal">Where I've worked and trained.</h2>
+
+        <div class="timeline">
+            <div class="timeline-item reveal">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-head">
+                        <h4>Full Stack Web Development Intern</h4>
+                        <span class="timeline-date">Jun 2026 — Jul 2026</span>
+                    </div>
+                    <p class="timeline-org">ElevanceSkills</p>
+                    <ul>
+                        <li>Completed industry-oriented training in full-stack web development.</li>
+                        <li>Developed a real-time web application using Spring Boot (Java).</li>
+                        <li>Worked across frontend and backend, REST APIs, and database integration.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-head">
+                        <h4>Web Development Intern</h4>
+                        <span class="timeline-date">Feb 2026 — Apr 2026</span>
+                    </div>
+                    <p class="timeline-org">1stop.ai — KSHITIJ, IIT Kharagpur</p>
+                    <ul>
+                        <li>Completed a web development internship under the KSHITIJ, IIT Kharagpur initiative.</li>
+                        <li>Designed and developed responsive web applications using modern web technologies.</li>
+                        <li>Applied frontend and backend concepts across practical assignments.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-head">
+                        <h4>International Study Abroad Programme</h4>
+                        <span class="timeline-date">Jun 2026 — Jul 2026</span>
+                    </div>
+                    <p class="timeline-org">Asian Institute of Technology, Thailand</p>
+                    <ul>
+                        <li>Completed a programme on cybersecurity and AI data analytics.</li>
+                        <li>Studied cybersecurity fundamentals, AI applications, and data analytics.</li>
+                        <li>Collaborated with international faculty and students in technical sessions.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Publications & Achievements -->
+        <div class="extras-grid">
+            <div class="extras-card reveal">
+                <h3><span class="extras-icon">Papers</span>Publications</h3>
+                <ul>
+                    <li>An Overview of Convective Flow of Nanofluids in a Backward-Facing Step Channel: A Numerical Approach <em>(in progress)</em></li>
+                    <li>ECHO — Efficient Conflict-aware Handoff &amp; Orchestration <em>(in progress)</em></li>
+                </ul>
+            </div>
+            <div class="extras-card reveal">
+                <h3><span class="extras-icon">Award</span>Achievements</h3>
+                <ul>
+                    <li>7th Rank Holder, Department of Computer Science &amp; Engineering, UEM Kolkata</li>
+                </ul>
+            </div>
+            <div class="extras-card reveal">
+                <h3><span class="extras-icon">Event</span>Hackathons</h3>
+                <ul>
+                    <li>DevSprint 2025 — ACM Student Chapter, UEM Kolkata</li>
+                    <li>Minecraft Technical Event 2025 — ACM Student Chapter, UEM Kolkata</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section contact">
+    <div class="container two-col contact-layout">
+        <div class="contact-copy reveal">
+            <p class="section-eyebrow">06 — Contact</p>
+            <h2 class="section-title">Let's build something intelligent together.</h2>
+            <p class="section-sub">
+                Open to internships, collaborations and roles in AI/ML and full-stack development.
+                The fastest way to reach me is email.
+            </p>
+
+            <div class="contact-list">
+                <a href="mailto:jeet2022saha@gmail.com" class="contact-row">
+                    <span class="contact-row-label">Email</span>
+                    <span class="contact-row-value">jeet2022saha@gmail.com</span>
+                </a>
+                <a href="tel:+918777860547" class="contact-row">
+                    <span class="contact-row-label">Phone</span>
+                    <span class="contact-row-value">+91 87778 60547</span>
+                </a>
+                <a href="https://github.com/jeetsaha1" target="_blank" rel="noopener" class="contact-row">
+                    <span class="contact-row-label">GitHub</span>
+                    <span class="contact-row-value">github.com/jeetsaha1</span>
+                </a>
+                <a href="https://linkedin.com/in/jeetsaha1" target="_blank" rel="noopener" class="contact-row">
+                    <span class="contact-row-label">LinkedIn</span>
+                    <span class="contact-row-value">linkedin.com/in/jeetsaha1</span>
+                </a>
+                <div class="contact-row contact-row-static">
+                    <span class="contact-row-label">Location</span>
+                    <span class="contact-row-value">Madhyamgram, Kolkata — 700130, West Bengal, India</span>
+                </div>
+            </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+            <label class="field">
+                <span>Your name</span>
+                <input type="text" required placeholder="Full name">
+            </label>
+            <label class="field">
+                <span>Your email</span>
+                <input type="email" required placeholder="you@example.com">
+            </label>
+            <label class="field">
+                <span>Message</span>
+                <textarea rows="5" required placeholder="What would you like to talk about?"></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary btn-block">Send message</button>
+            <p class="form-note" id="formNote">This form composes an email via your mail client — no data leaves your device.</p>
+        </form>
+    </div>
+
+    <footer class="footer">
+        <span>© <span id="year"></span> Jeet Saha. Designed &amp; built with intent.</span>
+        <div class="footer-links">
+            <a href="mailto:jeet2022saha@gmail.com">Email</a>
+            <a href="https://github.com/jeetsaha1" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://linkedin.com/in/jeetsaha1" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+    </footer>
+</section>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
