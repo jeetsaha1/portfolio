@@ -16,7 +16,6 @@ const CERTIFICATIONS = Array.isArray(window.certificationsData) ? window.certifi
 const PROJECTS = [
     { title: "OmniCataract-X 3.O", desc: "A research-prototype web application for cataract screening from fundus images — binary detection plus a continuous severity proxy, trained on Google Colab and deployed as a FastAPI + Gradio app on Render.", status: "ongoing" },
     { title: "Payroll Management System with AI Chatbot", desc: "A smart payroll system for employee management, paired with an AI chatbot for HR queries.", status: "completed" },
-    { title: "J.A.R.V.I.S", desc: "A personal AI assistant project focused on natural conversation and task automation.", status: "ongoing" },
     { title: "Time Management System", desc: "A web app for efficient time planning, built to help students structure their day.", status: "completed" },
     { title: "Sentiment Analyser", desc: "A system that automatically detects the emotional tone of user-provided text.", status: "completed" },
     { title: "Smart Retail Shelf Analytics", desc: "An in-progress computer vision project analysing retail shelves for stock and layout insights.", status: "ongoing" },
