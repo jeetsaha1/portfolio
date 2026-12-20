@@ -9,16 +9,22 @@ const INITIAL_CERTIFICATIONS = [
     { title: "The Joy of Computing Using Python", issuer: "NPTEL", year: "2025", image: "nptel_python.jpg" },
     { title: "Introduction to Machine Learning", issuer: "NPTEL", year: "2025", image: "nptel_ml.png" },
     { title: "What is Data Science", issuer: "Coursera", year: "2026", image:"couresera_ds.jpg" },
+    { title: "Data Structure and Algorithm using Java", issuer: "NPTEL", year: "2026", image:"nptel_dsa.png" },
+    { title: "Programming in C++", issuer: "NPTEL", year: "2026", image:"nptel_cpp.png" },
+    { title: "NPTEL Discipline Star", issuer: "NPTEL", year: "2026", image:"nptel_des_star.png" },
+    { title: "7th Rank Holder (1st Year)", issuer: "UEM Kolkata", year: "2025", image:"rank.jpg" },
+    { title: "1st Rank Holder (2nd Year)", issuer: "UEM Kolkata", year: "2026", image:"rank1.jpg" },
 ];
 
 const CERTIFICATIONS = Array.isArray(window.certificationsData) ? window.certificationsData : INITIAL_CERTIFICATIONS;
 
 const PROJECTS = [
-    { title: "OmniCataract-X 3.O", desc: "A research-prototype web application for cataract screening from fundus images — binary detection plus a continuous severity proxy, trained on Google Colab and deployed as a FastAPI + Gradio app on Render.", status: "ongoing" },
-    { title: "Payroll Management System with AI Chatbot", desc: "A smart payroll system for employee management, paired with an AI chatbot for HR queries.", status: "completed" },
-    { title: "Time Management System", desc: "A web app for efficient time planning, built to help students structure their day.", status: "completed" },
-    { title: "Sentiment Analyser", desc: "A system that automatically detects the emotional tone of user-provided text.", status: "completed" },
+    { title: "OmniCataract-X 3.O", desc: "A research-prototype web application for cataract screening from fundus images — binary detection plus a continuous severity proxy, trained on Google Colab and deployed as a FastAPI + Gradio app on Render.", status: "Completed" },
+    { title: "MakeMyTour Travel Website", desc: "A full-stack travel website developed using Spring Boot and Java for seamless booking and exploration.", status: "Completed" },
+    { title: "Trendora E-Commerce Shopping Cart", desc: "Trendora is a Flask-based e-commerce shopping cart application built around a lightweight SQLite data layer and server-rendered HTML templates.", status: "Completed" },
     { title: "Smart Retail Shelf Analytics", desc: "An in-progress computer vision project analysing retail shelves for stock and layout insights.", status: "ongoing" },
+    { title: "SIRPS-Sustainable-Investment-Return-Prediction-System", desc: "SIRPS is an end-to-end, real-world quantitative equity research pipeline and full-stack web platform studying the Indian clean-energy and energy-transition sector.", status: "Ongoing" },
+
 ];
 
 /* =====================================================
